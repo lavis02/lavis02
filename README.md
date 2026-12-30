@@ -10,7 +10,7 @@
 </div>
 
   ##
-
+My Stack 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-JAVA" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
   <!-- <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
@@ -22,9 +22,8 @@
 </div>
 <br>
   
-[Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lavis02\&layout=compact)
 
-<div align="center">
+<div align="right">
   <img src ="https://steamuserimages-a.akamaihd.net/ugc/2072262150969243013/26C01734A45D238AE7AAFE49CE3771D2B42AA2A0/?    imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" alt="mario">
 </div>
 
